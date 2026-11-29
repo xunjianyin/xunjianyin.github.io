@@ -1029,7 +1029,7 @@ const projects = [
     title: "Puzzle Game Hub",
     url: "https://arvid-pku.github.io/games/",
     category: "experiments",
-    description: "A single-page hub of 80+ web mini-games with a unified achievement system.",
+    description: "A hub of 80 browser mini-games (puzzle, arcade, strategy, word) with shared achievements.",
     badges: [
       { url: "https://arvid-pku.github.io/games/", img: "https://img.shields.io/badge/Demo-Live-brightgreen" }
     ],
@@ -1160,7 +1160,9 @@ const projects = [
   },
   //   {
   //   title: "Harmony Cube",
-  //   description: "Music Meets Geometry. (<a href=\"https://arvid-pku.github.io/harmony-cube/\" target=\"_blank\" rel=\"noopener\">Project Homepage</a>)",
+  //   url: "https://arvid-pku.github.io/harmony-cube/",
+  //   category: "experiments",
+  //   description: "A four-bar loop written on the faces of a cube: place notes on the staves, and the cube turns as it plays.",
   //   badges: [
   //     { url: "https://arvid-pku.github.io/harmony-cube/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
   //     { url: "https://arvid-pku.github.io/harmony-cube/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1194,7 +1196,9 @@ const projects = [
   },
   // {
   //   title: "Audio-Visualizer",
-  //   description: "A website to visualize audio. (<a href=\"https://xunjianyin.github.io/Audio-Visualizer/\" target=\"_blank\" rel=\"noopener\">Project Homepage</a>)",
+  //   url: "https://xunjianyin.github.io/Audio-Visualizer/",
+  //   category: "experiments",
+  //   description: "A browser audio visualizer with spectrum, waveform, radial, and spectrogram views of a dropped file, your microphone, or a built-in demo.",
   //   badges: [
   //     { url: "https://github.com/xunjianyin/Audio-Visualizer/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
   //     { url: "https://github.com/xunjianyin/Audio-Visualizer/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1206,7 +1210,9 @@ const projects = [
   // },
   // {
   //   title: "Maze-Generator-And-Solver",
-  //   description: "Generates random mazes and animates pathfinding solvers walking through them. (<a href=\"https://xunjianyin.github.io/Maze-Generator-And-Solver/\" target=\"_blank\" rel=\"noopener\">Project Homepage</a>)",
+  //   url: "https://xunjianyin.github.io/Maze-Generator-And-Solver/",
+  //   category: "experiments",
+  //   description: "Builds mazes from a seed with five generation algorithms and shows step by step how four search algorithms explore the same maze.",
   //   badges: [
   //     { url: "https://github.com/xunjianyin/Maze-Generator-And-Solver/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
   //     { url: "https://github.com/xunjianyin/Maze-Generator-And-Solver/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1293,7 +1299,9 @@ const projects = [
   // },
   // {
   //   title: "Rank-Anything",
-  //   description: "A website to rank anything (developing). (<a href=\"https://xunjianyin.github.io/rank-anything/\" target=\"_blank\" rel=\"noopener\">Project Homepage</a>)",
+  //   url: "https://xunjianyin.github.io/rank-anything/",
+  //   category: "experiments",
+  //   description: "A community ranking site: create topics, add items, rate them from one to five stars, and see them ranked by average rating.",
   //   badges: [
   //     { url: "https://github.com/Arvid-pku/ID-Photo-Helper/releases", img: "https://img.shields.io/badge/Version-0.1-blue" },
   //     { url: "https://github.com/xunjianyin/rank-anything/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
