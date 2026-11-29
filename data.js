@@ -1053,7 +1053,7 @@ const projects = [
     title: "Vision2Text",
     url: "https://arvid-pku.github.io/image2text/",
     category: "experiments",
-    description: "Convert images and videos to ASCII art in real-time.",
+    description: "Turn an image, a video, or your webcam into animated ASCII art in the browser, and save it as PNG, text, GIF, or video.",
     badges: [
       { url: "https://github.com/Arvid-pku/image2text/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
       { url: "https://github.com/Arvid-pku/image2text/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1081,7 +1081,7 @@ const projects = [
     title: "History Visualization",
     url: "https://arvid-pku.github.io/history_vis/",
     category: "experiments",
-    description: "A web application that visualizes world history through an interactive timeline and map.",
+    description: "A bilingual timeline of world history from 3000 BC to AD 2000 that shows the polities of eight regions side by side.",
     badges: [
       { url: "https://arvid-pku.github.io/history_vis/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
       { url: "https://arvid-pku.github.io/history_vis/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1105,7 +1105,7 @@ const projects = [
     title: "World of Physics",
     url: "https://arvid-pku.github.io/worldofphysics/",
     category: "experiments",
-    description: "A physics simulation platform where we can play with blocks, spring, rope, electric field, magnetic field, and more.",
+    description: "A 2D physics sandbox with blocks, ropes, springs, and charged bodies in electric and magnetic fields, with motion graphs and guided labs.",
     badges: [
       { url: "https://arvid-pku.github.io/worldofphysics/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
       { url: "https://arvid-pku.github.io/worldofphysics/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1235,7 +1235,7 @@ const projects = [
     title: "Bouncing Ball",
     url: "https://xunjianyin.github.io/bouncing-ball-animation/",
     category: "experiments",
-    description: "A physics playground where you drop and fling bouncing balls.",
+    description: "A physics playground with sound: drop and fling balls inside a ring, and every bounce plays a note.",
     badges: [
       { url: "https://github.com/xunjianyin/bouncing-ball-animation/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
       { url: "https://github.com/xunjianyin/bouncing-ball-animation/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1269,7 +1269,7 @@ const projects = [
     title: "HF-Downloader",
     url: "https://github.com/Arvid-pku/HF-Downloader",
     category: "tools",
-    description: "A <a href=\"https://greasyfork.org/zh-CN/scripts/543283-hugging-face-batch-downloader\" target=\"_blank\" rel=\"noopener\">Tampermonkey userscript</a> that enhances Hugging Face model pages with batch download functionality.",
+    description: "A <a href=\"https://greasyfork.org/zh-CN/scripts/543283-hugging-face-batch-downloader\" target=\"_blank\" rel=\"noopener\">Tampermonkey userscript</a> that adds batch download to Hugging Face model, dataset, and Space file pages.",
     badges: [
       { url: "https://greasyfork.org/zh-CN/scripts/543283-hugging-face-batch-downloader", img: "https://img.shields.io/badge/Version-1.0-blue" },
       { url: "https://github.com/Arvid-pku/HF-Downloader/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
