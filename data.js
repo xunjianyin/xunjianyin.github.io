@@ -988,10 +988,10 @@ const projects = [
     title: "MultAI",
     url: "https://github.com/Arvid-pku/MultAI",
     category: "tools",
-    description: "A Chrome extension that lets you talk to seven AI chat sites — ChatGPT, Claude, Gemini, Grok, Meta AI, DeepSeek, and Qwen — from one cockpit, with broadcast prompts, side-by-side compare, and a tiled layout.",
+    description: "A Chrome extension that sends one prompt to seven AI chat sites (ChatGPT, Claude, Gemini, Grok, Meta AI, DeepSeek, Qwen) and shows their answers side by side as they are written. One model can judge the others inside the same round, and past questions are kept in a searchable local history.",
     badges: [
-      { url: "https://github.com/Arvid-pku/MultAI/releases", img: "https://img.shields.io/badge/Version-0.1.0-blue" },
-      { url: "https://github.com/Arvid-pku/MultAI/blob/main/LICENSE", img: "https://img.shields.io/badge/License-MIT-blue" },
+      { url: "https://github.com/Arvid-pku/MultAI/blob/main/manifest.json", img: "https://img.shields.io/badge/Version-0.2.0-blue" },
+      { url: "https://github.com/Arvid-pku/MultAI#license", img: "https://img.shields.io/badge/License-MIT-blue" },
       { url: "https://github.com/Arvid-pku/MultAI/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/MultAI" },
       { url: "https://github.com/Arvid-pku/MultAI/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/MultAI" },
       { url: "https://github.com/Arvid-pku/MultAI/issues", img: "https://img.shields.io/github/issues/Arvid-pku/MultAI" },
@@ -1279,7 +1279,7 @@ const playground = [
     url: "https://arvid-pku.github.io/games/",
     group: "games",
     year: "2026",
-    description: "Eighty small browser games (puzzle, arcade, strategy, word) in one place, with shared achievements.",
+    description: "Seventy-nine small browser games shown as a visual index of their boards. Three daily puzzles are the same for every visitor, with a streak to keep.",
     demoPath: "photos/project-demo/games.png"
   }
 ];
