@@ -954,7 +954,7 @@ const projects = [
     title: "Claude Journal",
     url: "https://github.com/Arvid-pku/claude-journal",
     category: "tools",
-    description: "A live web interface to view, annotate, search, and analyze your Claude Code & Codex conversations. Talk to your AI directly from the browser, edit real history, and manage every session. (<a href=\"https://arvid-pku.github.io/claude-journal/\" target=\"_blank\" rel=\"noopener\">Interactive Guide</a>)",
+    description: "A local journal of your Claude Code and Codex sessions. It shows agent work day by day, lets you read a session turn by turn with the intermediate steps folded away, and indexes the files and commands each session touched. (<a href=\"https://arvid-pku.github.io/claude-journal/\" target=\"_blank\" rel=\"noopener\">Guide</a>)",
       badges: [
         { url: "https://www.npmjs.com/package/claude-journal", img: "https://img.shields.io/npm/v/claude-journal?color=c6603f&label=npm" },
         { url: "https://github.com/Arvid-pku/claude-journal/blob/main/LICENSE", img: "https://img.shields.io/badge/License-MIT-blue" },
@@ -1019,7 +1019,7 @@ const projects = [
     title: "CodeRead",
     url: "https://arvid-pku.github.io/coderead/",
     category: "tools",
-    description: "Turns a Python codebase into an interactive, importance-ranked dependency graph in a single self-contained HTML file.",
+    description: "Turns a Python codebase into a reading map in one offline HTML file: a call map laid out by call depth and module, the source code beside it, and a computed route that says what to read first.",
     badges: [
       { url: "https://arvid-pku.github.io/coderead/", img: "https://img.shields.io/badge/Demo-Live-brightgreen" }
     ],
@@ -1056,7 +1056,7 @@ const projects = [
     title: "History Visualization",
     url: "https://arvid-pku.github.io/history_vis/",
     category: "experiments",
-    description: "A bilingual timeline of world history from 3000 BC to AD 2000 that shows the polities of eight regions side by side.",
+    description: "A bilingual chart of world history from 3000 BC to AD 2000. Pick any year to see what existed in eight regions side by side, or pick a polity to see what came before and after it.",
     badges: [
       { url: "https://arvid-pku.github.io/history_vis/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
       { url: "https://arvid-pku.github.io/history_vis/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
