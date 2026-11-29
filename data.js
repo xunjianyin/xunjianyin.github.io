@@ -1000,20 +1000,21 @@ const projects = [
     isSelected: true,
     demoPath: "photos/project-demo/MultAI.png"
   },
-  {
-    title: "nnviz",
-    url: "https://github.com/Arvid-pku/nnviz",
-    category: "tools",
-    description: "Inspect any HuggingFace transformer's weights, activations, gradients, and KV cache as an interactive 3D web app. (<a href=\"https://arvid-pku.github.io/nnviz/\" target=\"_blank\" rel=\"noopener\">Live Demo</a>)",
-    badges: [
-      { url: "https://github.com/Arvid-pku/nnviz/blob/main/LICENSE", img: "https://img.shields.io/badge/License-Apache_2.0-blue" },
-      { url: "https://github.com/Arvid-pku/nnviz/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/nnviz" },
-      { url: "https://github.com/Arvid-pku/nnviz/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/nnviz" },
-      { url: "https://github.com/Arvid-pku/nnviz/issues", img: "https://img.shields.io/github/issues/Arvid-pku/nnviz" }
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/nnviz.png"
-  },
+  // Hidden: the repository is private, so the links are dead for visitors. Restore this entry when the repository is public.
+  // {
+  //   title: "nnviz",
+  //   url: "https://github.com/Arvid-pku/nnviz",
+  //   category: "tools",
+  //   description: "Inspect any HuggingFace transformer's weights, activations, gradients, and KV cache as an interactive 3D web app. (<a href=\"https://arvid-pku.github.io/nnviz/\" target=\"_blank\" rel=\"noopener\">Live Demo</a>)",
+  //   badges: [
+  //     { url: "https://github.com/Arvid-pku/nnviz/blob/main/LICENSE", img: "https://img.shields.io/badge/License-Apache_2.0-blue" },
+  //     { url: "https://github.com/Arvid-pku/nnviz/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/nnviz" },
+  //     { url: "https://github.com/Arvid-pku/nnviz/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/nnviz" },
+  //     { url: "https://github.com/Arvid-pku/nnviz/issues", img: "https://img.shields.io/github/issues/Arvid-pku/nnviz" }
+  //   ],
+  //   isSelected: false,
+  //   demoPath: "photos/project-demo/nnviz.png"
+  // },
   {
     title: "CodeRead",
     url: "https://arvid-pku.github.io/coderead/",
@@ -1025,46 +1026,20 @@ const projects = [
     isSelected: false,
     demoPath: "photos/project-demo/CodeRead.png"
   },
-  {
-    title: "Puzzle Game Hub",
-    url: "https://arvid-pku.github.io/games/",
-    category: "experiments",
-    description: "A hub of 80 browser mini-games (puzzle, arcade, strategy, word) with shared achievements.",
-    badges: [
-      { url: "https://arvid-pku.github.io/games/", img: "https://img.shields.io/badge/Demo-Live-brightgreen" }
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/games.png"
-  },
-  {
-    title: "Squirrel IM",
-    url: "https://github.com/Arvid-pku/IM",
-    category: "tools",
-    description: "Personal customizations of Squirrel (Rime), the macOS Chinese input method engine.",
-    badges: [
-      { url: "https://github.com/Arvid-pku/IM/blob/master/LICENSE.txt", img: "https://img.shields.io/badge/License-GPL_v3-blue" },
-      { url: "https://github.com/Arvid-pku/IM/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/IM" },
-      { url: "https://github.com/Arvid-pku/IM/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/IM" }
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/IM.png"
-  },
-  {
-    title: "Vision2Text",
-    url: "https://arvid-pku.github.io/image2text/",
-    category: "experiments",
-    description: "Turn an image, a video, or your webcam into animated ASCII art in the browser, and save it as PNG, text, GIF, or video.",
-    badges: [
-      { url: "https://github.com/Arvid-pku/image2text/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-      { url: "https://github.com/Arvid-pku/image2text/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-      { url: "https://github.com/Arvid-pku/image2text/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/image2text" },
-      { url: "https://github.com/Arvid-pku/image2text/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/image2text" },
-      { url: "https://github.com/Arvid-pku/image2text/issues", img: "https://img.shields.io/github/issues/Arvid-pku/image2text" },
-      { url: "https://github.com/Arvid-pku/image2text/pulls", img: "https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" }
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/Vison2Text.jpg"
-  },
+  // Hidden: the repository is private (personal configuration). Restore this entry when the repository is public.
+  // {
+  //   title: "Squirrel IM",
+  //   url: "https://github.com/Arvid-pku/IM",
+  //   category: "tools",
+  //   description: "Personal customizations of Squirrel (Rime), the macOS Chinese input method engine.",
+  //   badges: [
+  //     { url: "https://github.com/Arvid-pku/IM/blob/master/LICENSE.txt", img: "https://img.shields.io/badge/License-GPL_v3-blue" },
+  //     { url: "https://github.com/Arvid-pku/IM/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/IM" },
+  //     { url: "https://github.com/Arvid-pku/IM/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/IM" }
+  //   ],
+  //   isSelected: false,
+  //   demoPath: "photos/project-demo/IM.png"
+  // },
   // {
   //   title: "LLM Interpretability Workbench",
   //   description: "A workbench for interpreting the internals of large language models. (<a href=\"https://github.com/Arvid-pku/Modelen\" target=\"_blank\" rel=\"noopener\">Project Homepage</a>)",
@@ -1090,18 +1065,6 @@ const projects = [
     demoPath: "photos/project-demo/History Visualization.png"
   },
   {
-    title: "Tower of Babel",
-    url: "https://arvid-pku.github.io/Babel/",
-    category: "experiments",
-    description: "Type words and watch the letters stack, collide, and topple as physical bodies.",
-    badges: [
-      { url: "https://arvid-pku.github.io/Babel/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-      { url: "https://arvid-pku.github.io/Babel/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/Tower of Babel.png"
-  },
-    {
     title: "World of Physics",
     url: "https://arvid-pku.github.io/worldofphysics/",
     category: "experiments",
@@ -1112,6 +1075,15 @@ const projects = [
     ],
     isSelected: false,
     demoPath: "photos/project-demo/World of Physics.png"
+  },
+  {
+    title: "Playground",
+    url: "playground.html",
+    category: "experiments",
+    description: "Eleven small interactive pieces that run in the browser: text and sound experiments, simulations, and games.",
+    badges: [],
+    isSelected: false,
+    demoPath: "photos/project-demo/Playground.png"
   },
   {
     title: "Proactive AI Assistant",
@@ -1127,49 +1099,6 @@ const projects = [
     isSelected: false,
     demoPath: "photos/project-demo/Proactive AI Assistant.png"
   },
-  {
-    title: "Music Letter",
-    url: "https://xunjianyin.github.io/MusicLetter",
-    category: "experiments",
-    description: "Turn your letter into a song and let your heart be heard.",
-    badges: [
-      { url: "https://github.com/xunjianyin/MusicLetter/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-      { url: "https://github.com/xunjianyin/MusicLetter/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-      { url: "https://github.com/xunjianyin/MusicLetter/stargazers", img: "https://img.shields.io/github/stars/xunjianyin/MusicLetter" },
-      { url: "https://github.com/xunjianyin/MusicLetter/network/members", img: "https://img.shields.io/github/forks/xunjianyin/MusicLetter" },
-      { url: "https://github.com/xunjianyin/MusicLetter/issues", img: "https://img.shields.io/github/issues/xunjianyin/MusicLetter" },
-      { url: "https://github.com/xunjianyin/MusicLetter/pulls", img: "https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" },
-      { url: "https://xunjianyin.github.io/MusicLetter/", img: "https://img.shields.io/badge/Website-Music_Letter-blue" }
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/Music Letter.png"
-  },
-  {
-    title: "Text of Sisyphus",
-    url: "https://Arvid-pku.github.io/Sisyphus/",
-    category: "experiments",
-    description: "An interactive simulation where Sisyphus's collapse builds a text archive.",
-    badges: [
-      { url: "https://github.com/Arvid-pku/Sisyphus/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-      { url: "https://github.com/Arvid-pku/Sisyphus/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-      { url: "https://github.com/Arvid-pku/Sisyphus/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/Sisyphus" },
-      { url: "https://github.com/Arvid-pku/Sisyphus/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/Sisyphus" },
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/Text of Sisyphus.png"
-  },
-  //   {
-  //   title: "Harmony Cube",
-  //   url: "https://arvid-pku.github.io/harmony-cube/",
-  //   category: "experiments",
-  //   description: "A four-bar loop written on the faces of a cube: place notes on the staves, and the cube turns as it plays.",
-  //   badges: [
-  //     { url: "https://arvid-pku.github.io/harmony-cube/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-  //     { url: "https://arvid-pku.github.io/harmony-cube/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-  //   ],
-  //   isSelected: false,
-  //   demoPath: "photos/project-demo/Harmony Cube.png"
-  // },
   // {
   //   title: "Academic-Homepage-Template",
   //   description: "A clean, customizable template for academic homepages. (<a href=\"https://github.com/Arvid-pku/Academic-Homepage-Template\" target=\"_blank\" rel=\"noopener\">Project Homepage</a>)",
@@ -1179,48 +1108,6 @@ const projects = [
   //   ],
   //   isSelected: false,
   //   demoPath: "photos/project-demo/Academic-Homepage-Template.png"
-  // },
-  {
-    title: "Game-of-Life",
-    url: "https://xunjianyin.github.io/Game-of-Life/",
-    category: "experiments",
-    description: "An interactive sandbox for Conway's Game of Life.",
-    badges: [
-      { url: "https://github.com/xunjianyin/Game-of-Life/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-      { url: "https://github.com/xunjianyin/Game-of-Life/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-      { url: "https://github.com/xunjianyin/Game-of-Life/stargazers", img: "https://img.shields.io/github/stars/xunjianyin/Game-of-Life" },
-      { url: "https://github.com/xunjianyin/Game-of-Life/network/members", img: "https://img.shields.io/github/forks/xunjianyin/Game-of-Life" },
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/Game-of-Life.png"
-  },
-  // {
-  //   title: "Audio-Visualizer",
-  //   url: "https://xunjianyin.github.io/Audio-Visualizer/",
-  //   category: "experiments",
-  //   description: "A browser audio visualizer with spectrum, waveform, radial, and spectrogram views of a dropped file, your microphone, or a built-in demo.",
-  //   badges: [
-  //     { url: "https://github.com/xunjianyin/Audio-Visualizer/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-  //     { url: "https://github.com/xunjianyin/Audio-Visualizer/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-  //     { url: "https://github.com/xunjianyin/Audio-Visualizer/stargazers", img: "https://img.shields.io/github/stars/xunjianyin/Audio-Visualizer" },
-  //     { url: "https://github.com/xunjianyin/Audio-Visualizer/network/members", img: "https://img.shields.io/github/forks/xunjianyin/Audio-Visualizer" },
-  //   ],
-  //   isSelected: false,
-  //   demoPath: "photos/project-demo/Audio-Visualizer.png"
-  // },
-  // {
-  //   title: "Maze-Generator-And-Solver",
-  //   url: "https://xunjianyin.github.io/Maze-Generator-And-Solver/",
-  //   category: "experiments",
-  //   description: "Builds mazes from a seed with five generation algorithms and shows step by step how four search algorithms explore the same maze.",
-  //   badges: [
-  //     { url: "https://github.com/xunjianyin/Maze-Generator-And-Solver/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-  //     { url: "https://github.com/xunjianyin/Maze-Generator-And-Solver/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-  //     { url: "https://github.com/xunjianyin/Maze-Generator-And-Solver/stargazers", img: "https://img.shields.io/github/stars/xunjianyin/Maze-Generator-And-Solver" },
-  //     { url: "https://github.com/xunjianyin/Maze-Generator-And-Solver/network/members", img: "https://img.shields.io/github/forks/xunjianyin/Maze-Generator-And-Solver" },
-  //   ],
-  //   isSelected: false,
-  //   demoPath: "photos/project-demo/Maze-Generator-And-Solver.png"
   // },
   // {
   //   title: "Overleaf-Bib-Helper-Dev",
@@ -1237,40 +1124,6 @@ const projects = [
   //   isSelected: false,
   //   demoPath: "photos/project-demo/Overleaf-Bib-Helper.jpg"
   // },
-  {
-    title: "Bouncing Ball",
-    url: "https://xunjianyin.github.io/bouncing-ball-animation/",
-    category: "experiments",
-    description: "A physics playground with sound: drop and fling balls inside a ring, and every bounce plays a note.",
-    badges: [
-      { url: "https://github.com/xunjianyin/bouncing-ball-animation/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-      { url: "https://github.com/xunjianyin/bouncing-ball-animation/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-      { url: "https://github.com/xunjianyin/bouncing-ball-animation/stargazers", img: "https://img.shields.io/github/stars/xunjianyin/bouncing-ball-animation" },
-      { url: "https://github.com/xunjianyin/bouncing-ball-animation/network/members", img: "https://img.shields.io/github/forks/xunjianyin/bouncing-ball-animation" },
-      { url: "https://github.com/xunjianyin/bouncing-ball-animation/issues", img: "https://img.shields.io/github/issues/xunjianyin/bouncing-ball-animation" },
-      { url: "https://github.com/xunjianyin/bouncing-ball-animation/pulls", img: "https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" },
-      { url: "https://xunjianyin.github.io/bouncing-ball-animation/", img: "https://img.shields.io/badge/Website-Bouncing_Ball-blue" }
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/Bouncing Ball.png"
-  },
-  {
-    title: "Star-Maker",
-    url: "https://xunjianyin.github.io/star-maker/",
-    category: "experiments",
-    description: "Build star systems and watch planets orbit under live gravitational simulation.",
-    badges: [
-      { url: "https://github.com/xunjianyin/star-maker/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
-      { url: "https://github.com/xunjianyin/star-maker/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
-      { url: "https://github.com/xunjianyin/star-maker/stargazers", img: "https://img.shields.io/github/stars/xunjianyin/star-maker" },
-      { url: "https://github.com/xunjianyin/star-maker/network/members", img: "https://img.shields.io/github/forks/xunjianyin/star-maker" },
-      { url: "https://github.com/xunjianyin/star-maker/issues", img: "https://img.shields.io/github/issues/xunjianyin/star-maker" },
-      { url: "https://github.com/xunjianyin/star-maker/pulls", img: "https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" },
-      { url: "https://xunjianyin.github.io/star-maker/", img: "https://img.shields.io/badge/Website-Star_Maker-blue" }
-    ],
-    isSelected: false,
-    demoPath: "photos/project-demo/Star-Maker.png"
-  },
   {
     title: "HF-Downloader",
     url: "https://github.com/Arvid-pku/HF-Downloader",
@@ -1314,12 +1167,122 @@ const projects = [
   //   isSelected: false,
   //   demoPath: "photos/project-demo/Rank-Anything.png"
   // },
-  
+
 ];
 
 // Helper functions to filter projects
 const getSelectedProjects = () => projects.filter(project => project.isSelected);
 const getAllProjects = () => projects;
+
+// Playground: small interactive pieces, listed on playground.html (projects.html shows one
+// "Playground" entry for all of them). `source` is the public repository, when there is one.
+const playgroundGroups = [
+  { key: "text", label: "Text and language" },
+  { key: "sound", label: "Sound" },
+  { key: "simulation", label: "Physics and simulation" },
+  { key: "games", label: "Algorithms and games" }
+];
+
+const playground = [
+  {
+    title: "Tower of Babel",
+    url: "https://arvid-pku.github.io/Babel/",
+    source: "https://github.com/Arvid-pku/Babel",
+    group: "text",
+    year: "2025",
+    description: "Type, and each letter falls as a physical body. Words stack into towers that topple, and you can place lines, fans, wells, and portals to steer the letters.",
+    demoPath: "photos/project-demo/Tower of Babel.png"
+  },
+  {
+    title: "Text of Sisyphus",
+    url: "https://Arvid-pku.github.io/Sisyphus/",
+    source: "https://github.com/Arvid-pku/Sisyphus",
+    group: "text",
+    year: "2025",
+    description: "After Camus. Sisyphus pushes a stone made of words up a mountain of text; it rolls back, and each fallen sentence settles into an archive you can read. Visitors can help push.",
+    demoPath: "photos/project-demo/Text of Sisyphus.png"
+  },
+  {
+    title: "Music Letter",
+    url: "https://xunjianyin.github.io/MusicLetter",
+    source: "https://github.com/xunjianyin/MusicLetter",
+    group: "text",
+    year: "2025",
+    description: "Type a letter and each character sings a note. The letter plays back in the rhythm you typed it, and a link shares it with someone else.",
+    demoPath: "photos/project-demo/Music Letter.png"
+  },
+  {
+    title: "Vision2Text",
+    url: "https://arvid-pku.github.io/image2text/",
+    source: "https://github.com/Arvid-pku/image2text",
+    group: "text",
+    year: "2026",
+    description: "Turns an image, a video, or your webcam into animated ASCII art, and saves the result as PNG, text, GIF, or video.",
+    demoPath: "photos/project-demo/Vison2Text.jpg"
+  },
+  {
+    title: "Harmony Cube",
+    url: "https://arvid-pku.github.io/harmony-cube/",
+    source: "https://github.com/Arvid-pku/harmony-cube",
+    group: "sound",
+    year: "2025",
+    description: "A four-bar loop written on the faces of a cube. Place notes on the staves over C, Am, F, and G, and the cube turns as it plays.",
+    demoPath: "photos/project-demo/Harmony Cube.png"
+  },
+  {
+    title: "Audio Visualizer",
+    url: "https://xunjianyin.github.io/Audio-Visualizer/",
+    source: "https://github.com/xunjianyin/Audio-Visualizer",
+    group: "sound",
+    year: "2025",
+    description: "Spectrum, waveform, radial, and spectrogram views of an audio file you drop in, your microphone, or a built-in synthesized loop.",
+    demoPath: "photos/project-demo/Audio-Visualizer.png"
+  },
+  {
+    title: "Star-Maker",
+    url: "https://xunjianyin.github.io/star-maker/",
+    source: "https://github.com/xunjianyin/star-maker",
+    group: "simulation",
+    year: "2025",
+    description: "Build star systems on an ink-wash scroll and watch the planets orbit under a live gravity simulation.",
+    demoPath: "photos/project-demo/Star-Maker.png"
+  },
+  {
+    title: "Bouncing Ball",
+    url: "https://xunjianyin.github.io/bouncing-ball-animation/",
+    source: "https://github.com/xunjianyin/bouncing-ball-animation",
+    group: "simulation",
+    year: "2025",
+    description: "Drop and fling balls inside a ring. Every bounce plays a note, so the motion writes its own tune.",
+    demoPath: "photos/project-demo/Bouncing Ball.png"
+  },
+  {
+    title: "Game of Life",
+    url: "https://xunjianyin.github.io/Game-of-Life/",
+    source: "https://github.com/xunjianyin/Game-of-Life",
+    group: "simulation",
+    year: "2025",
+    description: "Conway's Game of Life as a sandbox: draw cells, load classic patterns, and watch the population statistics as the board evolves.",
+    demoPath: "photos/project-demo/Game-of-Life.png"
+  },
+  {
+    title: "Maze Generator and Solver",
+    url: "https://xunjianyin.github.io/Maze-Generator-And-Solver/",
+    source: "https://github.com/xunjianyin/Maze-Generator-And-Solver",
+    group: "games",
+    year: "2025",
+    description: "Builds mazes from a seed with five generation algorithms and shows, step by step, how breadth-first, depth-first, A*, and greedy search explore the same maze.",
+    demoPath: "photos/project-demo/Maze-Generator-And-Solver.png"
+  },
+  {
+    title: "Puzzle Game Hub",
+    url: "https://arvid-pku.github.io/games/",
+    group: "games",
+    year: "2026",
+    description: "Eighty small browser games (puzzle, arcade, strategy, word) in one place, with shared achievements.",
+    demoPath: "photos/project-demo/games.png"
+  }
+];
 
 // Research Experience Data
 const researchExperience = [

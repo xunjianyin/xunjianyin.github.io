@@ -81,6 +81,7 @@
       'index.html': 'home',
       'publications.html': 'publications',
       'projects.html': 'projects',
+      'playground.html': 'projects',
       'blogs.html': 'blogs',
       'blog-post.html': 'blogs',
       'photography.html': 'photography',

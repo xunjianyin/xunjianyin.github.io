@@ -14,9 +14,15 @@
   </url>
   <url>
     <loc>https://xunjianyin.github.io/projects.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xunjianyin.github.io/playground.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://xunjianyin.github.io/cv.html</loc>

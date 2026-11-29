@@ -143,11 +143,15 @@
         const li = document.createElement('li');
         li.className = 'project-item';
 
+        // A project on another site opens in a new tab; a page of this site (the playground) does not.
+        const external = /^https?:/.test(project.url);
         if (project.demoPath) {
           const imageLink = document.createElement('a');
           imageLink.href = project.url;
-          imageLink.target = '_blank';
-          imageLink.rel = 'noopener';
+          if (external) {
+            imageLink.target = '_blank';
+            imageLink.rel = 'noopener';
+          }
           imageLink.tabIndex = -1;   // the name link below is the keyboard target
           imageLink.setAttribute('aria-hidden', 'true');
           const img = document.createElement('img');
@@ -161,7 +165,7 @@
 
         const content = document.createElement('div');
         content.className = 'project-content';
-        content.innerHTML = `<div class="project-title"><a class="project-link" href="${project.url}" target="_blank" rel="noopener">${project.title}</a></div>`
+        content.innerHTML = `<div class="project-title"><a class="project-link" href="${project.url}"${external ? ' target="_blank" rel="noopener"' : ''}>${project.title}</a></div>`
           + `<div class="project-description">${project.description}</div>`;
         li.appendChild(content);
         list.appendChild(li);

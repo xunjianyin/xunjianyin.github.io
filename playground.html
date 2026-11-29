@@ -1,0 +1,220 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+  <script>/* Lenses: the reader's lens follows them across pages (easter/README.md). */(function(){try{var s=sessionStorage,l=s.getItem('lenses-active'),g=s.getItem('lenses-ground'),d=document,t;if(l&&/^[a-z]{2,20}$/.test(l)){d.documentElement.setAttribute('data-lens-arriving',l);if(g&&/^#[0-9a-f]{6}$/i.test(g)){t=d.createElement('style');t.id='lenses-prepaint';t.textContent='html[data-lens-arriving],html[data-lens-revealing]{background:'+g+'!important}html[data-lens-arriving] body{opacity:0;animation:lenses-failsafe 0s linear 3s forwards}@keyframes lenses-failsafe{to{opacity:1}}';d.head.appendChild(t)}}}catch(e){}})()</script>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Playground - Xunjian Yin</title>
+  <link rel="canonical" href="https://xunjianyin.github.io/playground.html">
+  <meta name="author" content="Xunjian Yin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Small interactive pieces by Xunjian Yin that run in the browser: text and sound experiments, simulations, and games.">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Playground - Xunjian Yin">
+  <meta property="og:description" content="Small interactive pieces that run in the browser: text and sound experiments, simulations, and games.">
+  <meta property="og:image" content="https://xunjianyin.github.io/photos/project-demo/Playground.png">
+  <meta property="og:url" content="https://xunjianyin.github.io/playground.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Playground - Xunjian Yin">
+  <meta name="twitter:description" content="Small interactive pieces that run in the browser: text and sound experiments, simulations, and games.">
+  <meta name="twitter:image" content="https://xunjianyin.github.io/photos/project-demo/Playground.png">
+
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="stylesheet" type="text/css" href="shared-styles.css">
+  <link rel="icon" type="image/png" href="figures/logo.png">
+  <style>
+    .page-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+      text-align: left;
+    }
+
+    .playground-crumb {
+      font-size: 14px;
+      margin: 0 0 12px;
+    }
+
+    .playground-intro {
+      color: #374151;
+      line-height: 1.6;
+      margin: 0 0 4px;
+      max-width: 62ch;
+    }
+
+    .playground-list {
+      list-style: none !important;
+      padding-left: 0 !important;
+      margin: 0 0 8px !important;
+    }
+
+    .playground-item {
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+      padding: 0;
+      margin: 0 0 22px;
+    }
+
+    .playground-thumb {
+      display: block;
+      line-height: 0;
+    }
+
+    /* The class name and the border are the ones projects.html uses, so the lenses treat
+       these screenshots the same way (easter/lenses). */
+    .playground-item .project-demo-image {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      height: auto;
+      object-fit: cover;
+      object-position: top center;
+      border: 1px solid #e5e7eb;
+    }
+
+    .playground-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 0 0 4px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0 10px;
+    }
+
+    .playground-title a { font-size: 16px; }
+
+    .playground-year {
+      font-size: 13px;
+      font-weight: 400;
+      color: #6b7280;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .playground-description {
+      margin: 0 0 6px;
+      line-height: 1.6;
+      color: #374151;
+    }
+
+    .playground-links {
+      font-size: 14px;
+      margin: 0;
+      color: #6b7280;
+    }
+
+    .playground-links a + a { margin-left: 14px; }
+
+    .project-group:first-of-type .project-group-heading { margin-top: 20px; }
+
+    [data-theme="dark"] .page-title,
+    [data-theme="dark"] .playground-title { color: var(--text-color); }
+    [data-theme="dark"] .playground-intro,
+    [data-theme="dark"] .playground-description { color: var(--text-color); }
+    [data-theme="dark"] .playground-year,
+    [data-theme="dark"] .playground-links { color: #9ca3af; }
+    [data-theme="dark"] .playground-item .project-demo-image { border-color: #374151; }
+
+    @media screen and (max-width: 640px) {
+      .playground-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-nav"></div>
+
+  <main id="main-content" class="main-content-wrapper page-shell">
+    <p class="playground-crumb"><a href="projects.html">&larr; Projects</a></p>
+    <h1 class="page-title" data-lens-trigger>Playground</h1>
+    <p class="playground-intro">Small interactive pieces I built out of curiosity. Each one runs in the browser and takes a minute to try.</p>
+
+    <div id="playground-groups"></div>
+    <noscript><p>This page lists small interactive pieces; it needs JavaScript to show them. The same pieces are in my <a href="https://github.com/Arvid-pku">GitHub</a> repositories.</p></noscript>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="site-shell.js?v=lenses-v19"></script>
+  <script src="utils.js"></script>
+  <script src="data.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      populatePlayground(playgroundGroups, playground);
+      initializeDarkMode();
+      initializeBackToTop();
+    });
+
+    /**
+     * Render the playground pieces under their group headings.
+     * The title and the screenshot link to the live piece; "Source" links to the repository
+     * when it is public.
+     */
+    function populatePlayground(groups, pieces) {
+      const root = document.getElementById('playground-groups');
+      groups.forEach(group => {
+        const items = pieces.filter(piece => piece.group === group.key);
+        if (!items.length) return;
+
+        const section = document.createElement('section');
+        section.className = 'project-group';
+        const heading = document.createElement('h2');
+        heading.className = 'project-group-heading';
+        heading.textContent = group.label;
+        section.appendChild(heading);
+
+        const list = document.createElement('ul');
+        list.className = 'playground-list';
+        items.forEach(piece => list.appendChild(renderPiece(piece)));
+        section.appendChild(list);
+        root.appendChild(section);
+      });
+    }
+
+    function renderPiece(piece) {
+      const li = document.createElement('li');
+      li.className = 'playground-item';
+
+      const imageLink = document.createElement('a');
+      imageLink.className = 'playground-thumb';
+      imageLink.href = piece.url;
+      imageLink.target = '_blank';
+      imageLink.rel = 'noopener';
+      imageLink.tabIndex = -1;   // the title link is the keyboard target
+      imageLink.setAttribute('aria-hidden', 'true');
+      const img = document.createElement('img');
+      img.src = piece.demoPath;
+      img.alt = '';
+      img.className = 'project-demo-image';
+      img.loading = 'lazy';
+      img.width = 720;
+      img.height = 450;
+      imageLink.appendChild(img);
+      li.appendChild(imageLink);
+
+      const content = document.createElement('div');
+      const source = piece.source
+        ? `<a class="project-link" href="${piece.source}" target="_blank" rel="noopener">Source</a>`
+        : '';
+      content.innerHTML =
+        `<h3 class="playground-title"><a class="project-link" href="${piece.url}" target="_blank" rel="noopener">${piece.title}</a>`
+        + `<span class="playground-year">${piece.year}</span></h3>`
+        + `<p class="playground-description">${piece.description}</p>`
+        + `<p class="playground-links"><a class="project-link" href="${piece.url}" target="_blank" rel="noopener">Open</a>${source}</p>`;
+      li.appendChild(content);
+      return li;
+    }
+  </script>
+</body>
+
+</html>
