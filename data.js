@@ -1068,7 +1068,7 @@ const projects = [
     title: "World of Physics",
     url: "https://arvid-pku.github.io/worldofphysics/",
     category: "experiments",
-    description: "A 2D physics sandbox with blocks, ropes, springs, and charged bodies in electric and magnetic fields, with motion graphs and guided labs.",
+    description: "A 2D physics bench that opens on a running experiment: predict, run, compare the measured value with the formula, and keep earlier runs on the graph. A separate workbench lets you build mechanics and electromagnetism scenes.",
     badges: [
       { url: "https://arvid-pku.github.io/worldofphysics/releases", img: "https://img.shields.io/badge/Version-1.0-blue" },
       { url: "https://arvid-pku.github.io/worldofphysics/blob/main/LICENSE.md", img: "https://img.shields.io/badge/License-MIT-blue" },
