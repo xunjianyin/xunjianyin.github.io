@@ -990,7 +990,7 @@ const projects = [
     category: "tools",
     description: "A Chrome extension that sends one prompt to seven AI chat sites (ChatGPT, Claude, Gemini, Grok, Meta AI, DeepSeek, Qwen) and shows their answers side by side as they are written. One model can judge the others inside the same round, and past questions are kept in a searchable local history.",
     badges: [
-      { url: "https://github.com/Arvid-pku/MultAI/blob/main/manifest.json", img: "https://img.shields.io/badge/Version-0.2.0-blue" },
+      { url: "https://github.com/Arvid-pku/MultAI/blob/main/manifest.json", img: "https://img.shields.io/badge/Version-0.2.1-blue" },
       { url: "https://github.com/Arvid-pku/MultAI#license", img: "https://img.shields.io/badge/License-MIT-blue" },
       { url: "https://github.com/Arvid-pku/MultAI/stargazers", img: "https://img.shields.io/github/stars/Arvid-pku/MultAI" },
       { url: "https://github.com/Arvid-pku/MultAI/network/members", img: "https://img.shields.io/github/forks/Arvid-pku/MultAI" },
